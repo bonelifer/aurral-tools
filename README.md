@@ -3,6 +3,8 @@
 Command-line helpers for [aurral](https://github.com/lklynet/aurral) with
 [deemix](https://github.com/bambanah/deemix) as its download source.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 | Tool | What it does |
 | --- | --- |
 | `get-deezer-arl.py` | Signs in to Deezer in a real browser, reads the ARL and hands it to deemix. Can run from cron. |
